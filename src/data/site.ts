@@ -102,7 +102,7 @@ export const sections: Record<'about' | 'work' | 'skills' | 'contact', SectionHe
     eyebrow: '02 · Mission Log',
     title: 'Featured Missions',
     intro:
-      'A selection of work where rebellion meets craftsmanship — each one pushed boundaries and delivered measurable impact.',
+      "Projects I've built and shipped on my own. More on the way.",
   },
   skills: {
     eyebrow: '03 · Loadout',
@@ -131,15 +131,6 @@ export const about = {
   paragraphs: [
     [
       'Started as a self-taught developer with an insatiable curiosity for how the web works. That curiosity turned into an 8-year journey building everything from scrappy MVPs to production platforms serving millions of users.',
-    ],
-    [
-      "Along the way, I've architected ",
-      { em: 'e-commerce systems' },
-      ' handling 10M+ transactions, built ',
-      { em: 'design systems' },
-      ' used across 15+ products, and created ',
-      { em: 'real-time dashboards' },
-      ' processing 100K+ events per second. The common thread? An obsession with solving real problems with elegant, performant solutions — not just chasing the latest tech trends.',
     ],
     [
       'Today I specialize in ',
@@ -190,32 +181,6 @@ export interface Project {
 export const projects: Project[] = [
   {
     code: 'MSN-01',
-    title: 'E-Commerce Platform',
-    description:
-      'Built a high-performance React/TypeScript platform handling 10M+ monthly transactions. Implemented a micro-frontends architecture with 99.9% uptime.',
-    tech: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Redis'],
-    impact: 'Increased conversion rate by 35% and reduced page load times by 60%.',
-    flag: 'Featured',
-  },
-  {
-    code: 'MSN-02',
-    title: 'Real-Time Analytics Dashboard',
-    description:
-      'Created a real-time data-visualization platform processing 100K+ events per second. Custom WebSocket implementation with D3.js visualizations.',
-    tech: ['React', 'D3.js', 'WebSocket', 'Python', 'ClickHouse'],
-    impact: 'Reduced decision-making time by 80% for data teams.',
-    flag: 'Featured',
-  },
-  {
-    code: 'MSN-03',
-    title: 'Design System & Component Library',
-    description:
-      'Architected and maintained a comprehensive design system used across 15+ products. Built with accessibility-first principles and comprehensive testing.',
-    tech: ['React', 'Storybook', 'TypeScript', 'Jest', 'Figma'],
-    impact: 'Reduced development time by 50% across all product teams.',
-  },
-  {
-    code: 'MSN-04',
     title: 'Filmpire — Movie Discovery App',
     description:
       'A full-stack movie-discovery app — React front end, Node.js back end, integrated with third-party APIs for movie data. Built as a public, end-to-end showcase.',
