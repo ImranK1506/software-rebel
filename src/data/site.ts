@@ -96,7 +96,7 @@ export const sections: Record<'about' | 'work' | 'skills' | 'contact', SectionHe
     eyebrow: '01 · Dossier',
     title: 'About the Rebel',
     intro:
-      'Many years in the trenches of front-end development — from startup MVPs to enterprise platforms serving millions of users.',
+      'Many years in the trenches of front-end development — from startup MVPs to enterprise platforms.',
   },
   work: {
     eyebrow: '02 · Mission Log',
@@ -130,7 +130,7 @@ export interface Trait {
 export const about = {
   paragraphs: [
     [
-      'Started as a self-taught developer with an insatiable curiosity for how the web works. That curiosity turned into an 8-year journey building everything from scrappy MVPs to production platforms serving millions of users.',
+      'Started as a self-taught developer with an insatiable curiosity for how the web works. That curiosity turned into an 8-year journey building everything from scrappy MVPs to production platforms.',
     ],
     [
       'Today I specialize in ',
