@@ -67,7 +67,7 @@ importers:
         specifier: ^8.74.0
         version: 8.74.0(eslint@9.39.5(jiti@1.21.7))(typescript@5.9.3)
       vite:
-        specifier: ^6.4.6
+        specifier: ^6.4.4
         version: 6.4.6(@types/node@22.20.7)(jiti@1.21.7)(yaml@2.8.1)
 
 packages:
